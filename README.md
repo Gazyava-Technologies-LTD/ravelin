@@ -47,6 +47,12 @@ cargo build --release
 cargo test
 ```
 
+For an exe to share, use the release script. It keeps the paths of your computer, and so your user name, out of the file, and writes `dist\Ravelin.exe`:
+
+```
+powershell -ExecutionPolicy Bypass -File release.ps1
+```
+
 To try it without touching the sound, copy the Equalizer APO `config` folder and set `RAVELIN_CONFIG_DIR` to the copy. With that set, `cargo run --features preview -- --preview` drives the window with real input, checks the files it writes, and saves pictures to `preview`.
 
 AGPL-3.0-only. Icons are from Lucide; see `LUCIDE-LICENSE`.
